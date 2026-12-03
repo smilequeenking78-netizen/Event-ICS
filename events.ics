@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//text-to-cal.com//ICS Generator//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20261203T085820Z-0@text-to-cal.com
+DTSTAMP:20261203T085820Z
+DTSTART;TZID=Asia/Calcutta:20261206T073000
+DTEND;TZID=Asia/Calcutta:20261206T170000
+SUMMARY:Wedding of students and tablet
+DESCRIPTION:Wedding of students and tablet at Savitribai Phule Government Polytechnic College\, Azamgarh.
+LOCATION:Savitribai Phule Government Polytechnic College Azamgarh
+END:VEVENT
+END:VCALENDAR
